@@ -1,0 +1,17 @@
+# Research material must not be committed (see README)
+*.pdf
+data/raw/
+data/processed/
+VERITAS-RAG/data/raw/
+VERITAS-RAG/data/processed/
+
+# Secrets and local config
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
