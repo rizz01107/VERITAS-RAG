@@ -20,7 +20,7 @@ The research domain is deliberately narrow: **parameter-efficient fine-tuning (L
 
 Only the foundation exists: configuration, data contracts, and document ingestion with provenance.
 
-See [`PROJECT_STATUS.md`](PROJECT_STATUS.md) for the exact implementation status, test results, and remaining work.
+See [`PROJECT_STATUS.md`](VERITAS-RAG/PROJECT_STATUS.md) for the exact implementation status, test results, and remaining work.
 
 | Area | State |
 |---|---|
@@ -135,9 +135,9 @@ Check the CLI help and project documentation for supported options. Verify paper
 
 PyMuPDF is available under AGPL-3.0 or a commercial licence. Review the following documents before choosing a software licence or distributing the repository:
 
-- [`docs/candidate_papers.md`](docs/candidate_papers.md)
-- [`docs/SOFTWARE_LICENSE.md`](docs/SOFTWARE_LICENSE.md)
-- [`docs/LICENSING.md`](docs/LICENSING.md)
+- [`docs/candidate_papers.md`](VERITAS-RAG/docs/candidate_papers.md)
+- [`docs/SOFTWARE_LICENSE.md`](VERITAS-RAG/docs/SOFTWARE_LICENSE.md)
+- [`docs/LICENSING.md`](VERITAS-RAG/docs/LICENSING.md)
 
 This is not legal advice.
 
@@ -147,15 +147,15 @@ This is not legal advice.
 
 | Document | Content |
 |---|---|
-| [`PROJECT_STATUS.md`](PROJECT_STATUS.md) | Exact status, actual test results, verified vs. unverified work |
-| [`docs/phase2_design.md`](docs/phase2_design.md) | Configuration, contracts, logging, experiment IDs, manifest and registry |
-| [`docs/phase3_design.md`](docs/phase3_design.md) | Ingestion design, OCR decisions, Windows notes and limitations |
-| [`docs/phase3_validation.md`](docs/phase3_validation.md) | Validation report, Windows testing and remaining Phase 3 work |
-| [`docs/candidate_papers.md`](docs/candidate_papers.md) | Eight candidate papers and their verification status |
-| [`docs/split_policy.md`](docs/split_policy.md) | Leakage-safe splitting and contradiction-cluster policy |
-| [`docs/research_integrity.md`](docs/research_integrity.md) | Novelty-claim rules and literature-search protocol |
-| [`docs/LICENSING.md`](docs/LICENSING.md) | Paper, dependency and repository licensing |
-| [`docs/SOFTWARE_LICENSE.md`](docs/SOFTWARE_LICENSE.md) | Software licensing considerations |
+| [`PROJECT_STATUS.md`](VERITAS-RAG/PROJECT_STATUS.md) | Exact status, actual test results, verified vs. unverified work |
+| [`docs/phase2_design.md`](VERITAS-RAG/docs/phase2_design.md) | Configuration, contracts, logging, experiment IDs, manifest and registry |
+| [`docs/phase3_design.md`](VERITAS-RAG/docs/phase3_design.md) | Ingestion design, OCR decisions, Windows notes and limitations |
+| [`docs/phase3_validation.md`](VERITAS-RAG/docs/phase3_validation.md) | Validation report, Windows testing and remaining Phase 3 work |
+| [`docs/candidate_papers.md`](VERITAS-RAG/docs/candidate_papers.md) | Eight candidate papers and their verification status |
+| [`docs/split_policy.md`](VERITAS-RAG/docs/split_policy.md) | Leakage-safe splitting and contradiction-cluster policy |
+| [`docs/research_integrity.md`](VERITAS-RAG/docs/research_integrity.md) | Novelty-claim rules and literature-search protocol |
+| [`docs/LICENSING.md`](VERITAS-RAG/docs/LICENSING.md) | Paper, dependency and repository licensing |
+| [`docs/SOFTWARE_LICENSE.md`](VERITAS-RAG/docs/SOFTWARE_LICENSE.md) | Software licensing considerations |
 
 ---
 
@@ -168,7 +168,7 @@ The ingestion heuristics—including reading order, heading detection, tables, a
 - Superscript/subscript structure is not fully handled.
 - Extraction results depend on the PyMuPDF version (`>=1.28.2,<1.29`).
 
-See [`docs/phase3_validation.md`](docs/phase3_validation.md) for details.
+See [`docs/phase3_validation.md`](VERITAS-RAG/docs/phase3_validation.md) for details.
 
 ---
 
